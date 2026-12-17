@@ -1,0 +1,6 @@
+{
+  "name": "Nova Assist",
+  "description": "Bilingual English and Malayalam AI voice assistant for hands-free device control, automated workflows, media playback, local file management, and smart home control.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
